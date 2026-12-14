@@ -4,7 +4,7 @@ Ultrahand (Tesla fork) overlay for Atmosphere's DNS MITM. Lets you toggle entrie
 
 ## Why this fork exists
 
-This fork publishes a built overlay, kept current against libultrahand.
+This fork publishes a built overlay, kept current against lastest libultrahand.
 
 The overlay source is not modified.
 
